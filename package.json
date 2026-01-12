@@ -1,0 +1,16 @@
+{
+    "name": "bni-app-root",
+    "version": "1.0.0",
+    "description": "Root package for deployment",
+    "main": "server/index.js",
+    "scripts": {
+        "start": "node server/index.js",
+        "build": "./render-build.sh"
+    },
+    "dependencies": {
+        "concurrently": "^8.2.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
